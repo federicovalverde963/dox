@@ -1,0 +1,58 @@
+
+
+:root {
+	--black: #2d2d2d;
+	--white: #fff;
+	--green: #009379;
+	--red: #ff6250;
+	--pink: #f3afa8;
+	--grey: #f3f3f3;
+	--yellow: #f7d684;
+  --font-family: "Epilogue", sans-serif;
+}
+
+
+*{
+	margin:0;
+	padding:0;
+	border-box
+}
+.box{
+	width:300px;
+	height:300px;
+	background-color:red;
+	padding:40px;
+}
+
+.container{
+	max-width:1196px;
+	margin:auto;
+}
+.row{
+	display:flex;
+	flex-wrap:wrap;
+}
+ul,ol{
+	list-style:none;
+}
+a{
+	text-decoration: none;
+}
+body{
+	font-family: var(--font-family)
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                   header                                   */
+/* -------------------------------------------------------------------------- */
+
+header.logo
+header.menu{
+	width:50%;
+}
+header.menu{
+	text-align: right;
+}
+header.menu li{
+	display:inline-block;
+}
